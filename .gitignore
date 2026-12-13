@@ -1,0 +1,9 @@
+.venv/
+data/
+*.csv
+.ipynb_checkpoints/
+.tmp/
+__pycache__/
+
+.tmp*/
+!answer_extra.csv
