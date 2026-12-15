@@ -1,0 +1,17 @@
+{
+  "inputs": {
+    "data/history.parquet": "064eb96a435bfb2b075ac5744e37f2988257cbfbed828635a073f6695a97f249",
+    "data/catalog.parquet": "e9f144e538038f80723afaa6fd7d5eba73859546c32f1db4a06a94bbec23a2ec",
+    "data/requests.parquet": "9ac8b89384fbeaa4dacfe8cb6a67a186ebaa0ab2f36410c2b91eb9022d084b36",
+    "data/requests_extra.parquet": "cef8e04ed6cf1c0963756e68762f4c74aefa9ff547d05dd9069f64b59ed230ae"
+  },
+  "outputs": {
+    "output/answer.csv": "9ba0d0bed0370ce6780f89c87f1b77aef3c75d73e86b714edd210563103f4ae1",
+    "output/answer_extra.csv": "7590032afd2945c3b6e9a6166ed3b82ec4b0ee540c99691d6e482559f72db8e8"
+  },
+  "models": {
+    "models/contact.cbm": "c457a3c14b2a9372a0cfbc89c3ddbb3fdbc137ee266f3276b8b7778e472f142b",
+    "models/i2i.cbm": "a72ff0250e99c8960ab8c036bf8659c004684930ed4e5e8fde6ef4daf7952969",
+    "models/interest.cbm": "f2b060357c002a31c6e6eb327e07bb898b71513394c1ac324f524267b145b952"
+  }
+}

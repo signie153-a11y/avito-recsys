@@ -1,9 +1,11 @@
+/data/
+/work/
+/output/
 .venv/
-data/
-*.csv
-.ipynb_checkpoints/
-.tmp/
+.ruff_cache/
 __pycache__/
-
+*.csv
+*.parquet
+*.duckdb*
+*.log
 .tmp*/
-!answer_extra.csv
